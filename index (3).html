@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Lakshay 💌</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1d1340;--dusk:#5b2a86;--rose:#ff6f91;--blush:#ffd6e0;--gold:#ffc971;--paper:#fff1f4;--ink:#4a1d3f}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:'Caveat',cursive;color:#fff;overflow:hidden;
+background:radial-gradient(ellipse at 50% 120%,#ff6f91 0%,transparent 55%),linear-gradient(180deg,var(--night),var(--dusk) 70%,#b0407f);
+-webkit-tap-highlight-color:transparent}
+.stars,.float{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.2;animation:tw 3s infinite ease-in-out}
+@keyframes tw{50%{opacity:.9;transform:scale(1.6)}}
+.fh{position:absolute;bottom:-40px;animation:rise linear forwards;opacity:.0}
+@keyframes rise{10%{opacity:.7}100%{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+
+main{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center}
+h1{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(2rem,7vw,3.4rem);line-height:1.1;text-shadow:0 4px 24px rgba(255,111,145,.5)}
+.sub{font-size:1.6rem;color:var(--blush)}
+svg.route{width:min(86vw,420px);height:auto;overflow:visible}
+.city{font-family:'Caveat';font-size:17px;fill:#fff;font-weight:700}
+.dot{fill:var(--gold);animation:pulse 2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.5);opacity:.6}}
+.arc{fill:none;stroke:var(--blush);stroke-width:2;stroke-dasharray:3 7;stroke-linecap:round;opacity:.8}
+
+/* envelope */
+.env{position:relative;width:min(78vw,300px);aspect-ratio:3/2;margin-top:6px;border:0;background:none;cursor:pointer;perspective:900px;filter:drop-shadow(0 18px 28px rgba(0,0,0,.35));transition:transform .3s}
+.env:hover{transform:translateY(-4px) rotate(-1deg)}
+.env:focus-visible{outline:3px solid var(--gold);outline-offset:8px;border-radius:8px}
+.env>i{position:absolute;inset:0;display:block}
+.eb{background:#ffb3c6;border-radius:6px}
+.ef{background:linear-gradient(135deg,#ff8fab,#ff6f91);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:6px}
+.fl{background:#ff9bb5;clip-path:polygon(0 0,100% 0,50% 60%);transform-origin:top;transition:transform .8s cubic-bezier(.5,0,.2,1);z-index:3;backface-visible:hidden}
+.seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;font-size:2.2rem;animation:beat 1.2s infinite;transition:opacity .3s}
+@keyframes beat{0%,100%{transform:translate(-50%,-50%) scale(1)}15%{transform:translate(-50%,-50%) scale(1.25)}30%{transform:translate(-50%,-50%) scale(1)}45%{transform:translate(-50%,-50%) scale(1.18)}}
+.env.open .fl{transform:rotateX(180deg);z-index:1}
+.env.open .seal{opacity:0}
+.hint{font-size:1.4rem;color:var(--blush);animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+
+/* letter */
+.veil{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(29,19,64,.6);backdrop-filter:blur(4px);z-index:10}
+.veil.on{display:flex}
+.paper{position:relative;width:min(94vw,560px);max-height:90vh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.5);animation:unfold .9s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes unfold{from{transform:translateY(40vh) scale(.4) rotate(-6deg);opacity:0}}
+.scroll{overflow-y:auto;padding:28px 26px 10px;scroll-behavior:smooth;
+background:repeating-linear-gradient(transparent 0 33px,rgba(255,111,145,.18) 33px 34px)}
+.scroll p{font-size:clamp(1.35rem,4.4vw,1.65rem);line-height:34px;margin-bottom:34px;opacity:0;transform:translateY(8px);transition:opacity .9s,transform .9s}
+.scroll p.show{opacity:1;transform:none}
+.scroll .to{font-family:'Fraunces',serif;font-style:italic;font-size:1.7rem;line-height:1.3}
+.scroll .big{font-size:2rem;color:var(--rose);font-weight:700}
+.scroll .sig{text-align:right;font-size:2rem;font-weight:700;color:var(--rose)}
+.bar{display:flex;gap:10px;justify-content:center;padding:12px 16px 16px;border-top:1px dashed rgba(255,111,145,.5)}
+button.b{font:700 1.4rem 'Caveat',cursive;border:0;border-radius:999px;padding:8px 20px;background:var(--rose);color:#fff;cursor:pointer;box-shadow:0 6px 16px rgba(255,111,145,.5);transition:transform .15s}
+button.b:hover{transform:scale(1.06)}
+button.b:active{transform:scale(.94)}
+button.b.alt{background:#fff;color:var(--rose);box-shadow:none;border:2px solid var(--rose)}
+button.b:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.kcount{position:absolute;right:14px;top:-14px;background:var(--gold);color:var(--ink);font-weight:700;font-size:1.2rem;padding:2px 14px;border-radius:999px;opacity:0;transition:opacity .3s}
+.kcount.on{opacity:1}
+.pop{position:fixed;pointer-events:none;z-index:30;font-size:1.8rem;animation:pop 1.2s ease-out forwards}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1.3);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}.scroll p{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars" aria-hidden="true"></div>
+<div class="float" id="float" aria-hidden="true"></div>
+
+<main>
+  <h1>Hey Lakshay,<br>this one’s for you</h1>
+  <p class="sub">one month down, many more to go</p>
+
+  <svg class="route" viewBox="0 0 300 140" role="img" aria-label="A heart travelling from Mumbai to Delhi">
+    <path id="arc" class="arc" d="M80 112 Q 90 20 215 28"/>
+    <circle class="dot" cx="80" cy="112" r="6"/>
+    <circle class="dot" cx="215" cy="28" r="6" style="animation-delay:1s"/>
+    <text class="city" x="80" y="134" text-anchor="middle">Mumbai (me)</text>
+    <text class="city" x="215" y="15" text-anchor="middle">Delhi (you)</text>
+    <g><text font-size="22" text-anchor="middle" dy="7" fill="#ff6f91">♥</text>
+      <animateMotion dur="4.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.85;1" calcMode="linear"><mpath href="#arc"/></animateMotion></g>
+  </svg>
+
+  <button class="env" id="env" aria-label="Open the letter">
+    <i class="eb"></i><i class="ef"></i><i class="fl"></i><span class="seal">💌</span>
+  </button>
+  <p class="hint" id="hint">tap to open your letter</p>
+</main>
+
+<div class="veil" id="veil" role="dialog" aria-modal="true" aria-label="Letter for Lakshay">
+  <div class="paper">
+    <span class="kcount" id="kc">0 💋</span>
+    <div class="scroll" id="scroll">
+      <p class="to">Dear Lakshay,</p>
+      <p>Or should I call you “babu”? Sweetie? Or downright sexy… whatever the name, I am so happy I met you.</p>
+      <p>Before you, my days were unimaginably cold, alone and depressed. It’s not the loneliness that scared me, it was me not being able to try and fix it. I was tired, sad and honestly broken, but I decided to give everything one last chance, and well, I think that is when God heard me cry and gave me an amazing gift in your form.</p>
+      <p>You will always be a god-given magic to me. I honestly don’t know the future, and as much as we wishfully want to be together, I know you will always be my favourite. You already are. 💗</p>
+      <p>I am scared to like someone because of my past, and when it comes to you… idk, you give me this unique confidence that makes me want to take the risk, and I am doing it now and will do it for however long we are together. I like babbbbbuuuuu sooo soo soo soo much.</p>
+      <p>You don’t deserve the pain you feel, and yet you try to fix mine. You don’t deserve the scars you carry, and yet you try to understand mine. You are really a space that lets my softness and gentleness breathe instead of scaring them or judging them. Thank you!!</p>
+      <p>And a million kisses for surviving a month with a trouble like me. But yeah, I am not gonna let you go for many many many more such months.</p>
+      <p class="big">Muaaaaahhhhhh!!!</p>
+      <p class="sig">Love, Bhavika 💕</p>
+    </div>
+    <div class="bar">
+      <button class="b" id="kiss">Send a kiss 💋</button>
+      <button class="b alt" id="close">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // stars
+  var st=$('stars');
+  for(var i=0;i<60;i++){var s=document.createElement('span');s.className='star';
+    s.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*70+'%;animation-delay:'+Math.random()*3+'s';st.appendChild(s)}
+  // drifting hearts
+  var fl=$('float'),em=['💗','💖','💕','✨','💘'];
+  function drift(){if(reduce)return;var h=document.createElement('span');h.className='fh';
+    h.textContent=em[Math.floor(Math.random()*em.length)];
+    h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*18)+'px';
+    h.style.animationDuration=(7+Math.random()*6)+'s';fl.appendChild(h);
+    setTimeout(function(){h.remove()},14000)}
+  setInterval(drift,700);
+  // burst
+  function burst(x,y,n,set){for(var i=0;i<n;i++){var p=document.createElement('span');p.className='pop';
+    p.textContent=set[Math.floor(Math.random()*set.length)];p.style.left=x+'px';p.style.top=y+'px';
+    var a=Math.random()*Math.PI*2,d=60+Math.random()*120;
+    p.style.setProperty('--x',Math.cos(a)*d+'px');p.style.setProperty('--y',(Math.sin(a)*d-60)+'px');
+    p.style.setProperty('--r',(Math.random()*80-40)+'deg');document.body.appendChild(p);
+    setTimeout(function(q){q.remove()},1300,p)}}
+  document.addEventListener('pointerdown',function(e){
+    if(e.target.closest('.paper'))return;burst(e.clientX,e.clientY,5,['💗','💖','✨'])});
+
+  var env=$('env'),veil=$('veil'),sc=$('scroll'),ps=sc.querySelectorAll('p'),timers=[],opened=false;
+  function reveal(){
+    timers.forEach(clearTimeout);timers=[];
+    ps.forEach(function(p){p.classList.remove('show')});
+    sc.scrollTop=0;
+    var t=700;
+    ps.forEach(function(p,i){
+      timers.push(setTimeout(function(){p.classList.add('show');
+        if(i>1)sc.scrollTo({top:p.offsetTop-90,behavior:'smooth'});
+        if(i===ps.length-2){var r=veil.getBoundingClientRect();burst(r.width/2,r.height/2,16,['💋','💗','💖'])}
+      },reduce?0:t));
+      t+= Math.min(2600,900+p.textContent.length*14);
+    });
+  }
+  env.addEventListener('click',function(e){
+    if(opened)return;opened=true;env.classList.add('open');$('hint').style.visibility='hidden';
+    burst(e.clientX||innerWidth/2,e.clientY||innerHeight/2,10,['💌','💗','✨']);
+    setTimeout(function(){veil.classList.add('on');reveal();$('kiss').focus()},reduce?0:900);
+  });
+  $('close').addEventListener('click',function(){
+    veil.classList.remove('on');timers.forEach(clearTimeout);
+    opened=false;env.classList.remove('open');$('hint').style.visibility='visible';
+    $('hint').textContent='tap to read it again 💌';
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&veil.classList.contains('on'))$('close').click()});
+  var n=0,kc=$('kc');
+  $('kiss').addEventListener('click',function(e){
+    n++;kc.textContent=n+' 💋';kc.classList.add('on');
+    var r=e.target.getBoundingClientRect();
+    burst(r.left+r.width/2,r.top,8,['💋','💗','😘','💖']);
+  });
+})();
+</script>
+</body>
+</html>
